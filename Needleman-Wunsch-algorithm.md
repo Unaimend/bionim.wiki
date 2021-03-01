@@ -50,3 +50,6 @@ There are overloads which accept this type instead of all five required argument
 let grid = needlemanWunsch(options)
 let alignment = calculateAlignment(grid, options)
 ```
+
+## References
+https://upload.wikimedia.org/wikipedia/en/c/c4/ParallelNeedlemanAlgorithm.pdf
