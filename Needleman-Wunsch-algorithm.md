@@ -40,4 +40,13 @@ C  -6  -4  -2  -2  -1  -1   1   0
 A  -7  -5  -3  -1  -2  -2   0   0
 
 ```
-
+## Options structure
+If you need your configurations in other places you can use the `needlemanWunschConfig` type
+```nim
+let options = needlemanWunschConfig(sequence1: "GCATGCU", sequence2: "GATTACA", indel_penal: -1, match: 1, mismatch: -1)
+```
+There are overloads which accept this type instead of all five required arguments separately.
+```nim
+let grid = needlemanWunsch(options)
+let alignment = calculateAlignment(grid, options)
+```
