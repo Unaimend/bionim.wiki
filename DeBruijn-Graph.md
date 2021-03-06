@@ -16,5 +16,5 @@ The you have to execute
 This of course requires that the `dot` package is install on your system.
 
 This should render a graph which looks like this.
-![sry](img/example.png)
+[[https://github.com/Unaimend/bionim/blob/working/img/example.png|alt=octocat]]
 
